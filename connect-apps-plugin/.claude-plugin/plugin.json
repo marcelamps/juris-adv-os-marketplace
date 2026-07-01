@@ -1,0 +1,8 @@
+{
+  "name": "connect-apps-plugin",
+  "version": "0.1.0",
+  "description": "Conecta todo o ecossistema Adv-OS: bridge entre ia-combativa-adv-os, civel-adv-os e juris-adv-os; integracao com o backend advocacia-ia (Flask/REST API); sincronizacao com biblioteca-skills-juridicas e claude-skills-advocacia; gestao centralizada via ai-skills-hub. Rode /connect-status para ver o estado de todos os apps, /connect-backend para consultar casos e clientes, e /sync-skills para importar skills das bibliotecas.",
+  "author": {
+    "name": "Adv-OS Ecosystem"
+  }
+}
