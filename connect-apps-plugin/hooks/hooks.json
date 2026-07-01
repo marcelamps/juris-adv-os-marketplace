@@ -1,0 +1,14 @@
+{
+  "SessionStart": [
+    {
+      "matcher": "",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "echo '[connect-apps-plugin] Ecossistema Adv-OS conectado. Rode /connect-status para ver o estado de todos os apps.'",
+          "timeout": 5
+        }
+      ]
+    }
+  ]
+}
